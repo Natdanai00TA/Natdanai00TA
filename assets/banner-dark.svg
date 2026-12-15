@@ -1,28 +1,66 @@
-<svg width="850" height="210" viewBox="0 0 850 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="850" height="230" viewBox="0 0 850 230" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .meta { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; fill: #6E7681; }
-    .name { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 54px; font-weight: 700; letter-spacing: -0.04em; fill: #F0F6FC; }
-    .role-primary { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 500; letter-spacing: -0.01em; fill: #C9D1D9; }
-    .role-secondary { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 400; fill: #8B949E; }
-    .tag { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.08em; fill: #8B949E; }
+    .eyebrow { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; fill: #8B949E; }
+    .name { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 60px; font-weight: 700; letter-spacing: -0.04em; fill: #F5F5F4; }
+    .sub { font-family: 'Helvetica Neue', Helvetica, 'Sukhumvit Set', 'Thonburi', Arial, sans-serif; font-size: 15px; font-weight: 400; fill: #A1A1AA; }
+    .tag { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 500; fill: #D4D4D8; }
+    .tile-text { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; letter-spacing: -0.03em; fill: #F5F5F4; }
+    .tile-meta { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.1em; fill: #71717A; }
   </style>
 
-  <!-- Container -->
-  <rect x="0.5" y="0.5" width="849" height="209" rx="10" fill="#0D1117" stroke="#21262D"/>
+  <!-- Base Card -->
+  <rect x="0.5" y="0.5" width="849" height="229" rx="14" fill="#111113" stroke="#27272A"/>
 
-  <!-- Top Grid Row -->
-  <text x="36" y="36" class="meta">00 / PROFILE</text>
-  <text x="814" y="36" text-anchor="end" class="meta">COMPUTER SCIENCE  —  UX/UI</text>
-  <line x1="36" y1="52" x2="814" y2="52" stroke="#21262D" stroke-width="1"/>
+  <!-- Subtle Vertical Divider -->
+  <line x1="534" y1="24" x2="534" y2="206" stroke="#27272A" stroke-width="1"/>
 
-  <!-- Main Swiss Typography Block -->
-  <text x="34" y="122" class="name">Natdanai</text>
+  <!-- Left Typography Column -->
+  <rect x="42" y="34" width="8" height="8" rx="1.5" fill="#FF4F00"/>
+  <text x="58" y="42" class="eyebrow">NATDANAI  /  THAILAND</text>
 
-  <text x="814" y="102" text-anchor="end" class="role-primary">UX/UI Designer &amp; Web Developer</text>
-  <text x="814" y="123" text-anchor="end" class="role-secondary">Interfaces in Figma. Production in Next.js, JS &amp; PHP.</text>
+  <text x="40" y="114" class="name">Natdanai</text>
+  <text x="42" y="144" class="sub">วิทยาการคอมพิวเตอร์  —  ออกแบบ UX/UI และพัฒนาเว็บ</text>
 
-  <!-- Bottom Grid Row -->
-  <line x1="36" y1="156" x2="814" y2="156" stroke="#21262D" stroke-width="1"/>
-  <text x="36" y="182" class="tag">FIGMA   ·   NEXT.JS   ·   JAVASCRIPT   ·   PHP</text>
-  <text x="814" y="182" text-anchor="end" class="meta">@NATDANAI00TA</text>
+  <!-- Minimal Color-Coded Stack Row -->
+  <g transform="translate(42, 178)">
+    <circle cx="5" cy="5" r="4" fill="#FF4F00"/>
+    <text x="16" y="9" class="tag">Figma</text>
+
+    <circle cx="82" cy="5" r="4" fill="#3B82F6"/>
+    <text x="93" y="9" class="tag">Next.js</text>
+
+    <circle cx="166" cy="5" r="4" fill="#F59E0B"/>
+    <text x="177" y="9" class="tag">JavaScript</text>
+
+    <circle cx="270" cy="5" r="4" fill="#10B981"/>
+    <text x="281" y="9" class="tag">PHP</text>
+  </g>
+
+  <!-- Right Swiss / Bauhaus Geometric Grid (3x2) -->
+  <g transform="translate(564, 34)">
+    <!-- Row 1, Col 1: International Orange block with cutout arc -->
+    <rect x="0" y="0" width="76" height="76" rx="12" fill="#FF4F00"/>
+    <path d="M76 38 A38 38 0 0 0 38 76 L76 76 Z" fill="#111113"/>
+
+    <!-- Row 1, Col 2: Warm Amber Circle -->
+    <rect x="84" y="0" width="76" height="76" rx="38" fill="#F59E0B"/>
+    <circle cx="122" cy="38" r="14" fill="#111113"/>
+
+    <!-- Row 1, Col 3: Minimal Hairline Tile -->
+    <rect x="168" y="0" width="76" height="76" rx="12" fill="#18181B" stroke="#27272A"/>
+    <line x1="180" y1="64" x2="232" y2="12" stroke="#3F3F46" stroke-width="1.2"/>
+    <text x="180" y="24" class="tile-meta">CS</text>
+    <text x="232" y="64" text-anchor="end" class="tile-meta">2026</text>
+
+    <!-- Row 2, Col 1: Typographic UX Tile -->
+    <rect x="0" y="84" width="76" height="76" rx="12" fill="#18181B" stroke="#27272A"/>
+    <text x="38" y="129" text-anchor="middle" class="tile-text">UX</text>
+
+    <!-- Row 2, Col 2: Cobalt Blue Arch -->
+    <path d="M84 122 C84 101 101 84 122 84 C143 84 160 101 160 122 L160 160 L84 160 Z" fill="#2563EB"/>
+
+    <!-- Row 2, Col 3: Emerald Square with White Circle -->
+    <rect x="168" y="84" width="76" height="76" rx="12" fill="#10B981"/>
+    <circle cx="206" cy="122" r="16" fill="#F5F5F4"/>
+  </g>
 </svg>
