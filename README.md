@@ -66,13 +66,7 @@
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Natdanai00TA&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=38BDF8" alt="Natdanai's GitHub Stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=Natdanai00TA&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=38BDF8&currStreakLabel=818CF8" alt="Natdanai's GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Natdanai00TA&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8" alt="Top Languages" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Natdanai00TA&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=38BDF8&currStreakLabel=818CF8" alt="Natdanai's GitHub Streak" />
 </div>
 
 ---
@@ -80,7 +74,7 @@
 ### 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Natdanai00TA&bg_color=0D1117&color=818CF8&line=38BDF8&point=F0F6FC&area=true&hide_border=true" alt="Natdanai's GitHub Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Natdanai00TA&theme=tokyonight" alt="Natdanai's GitHub Activity Graph" width="100%" />
 </div>
 
 <br />
