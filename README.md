@@ -36,7 +36,7 @@
 #### 03 / สถิติและกิจกรรม
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Natdanai00TA&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=111113&title_color=FF4F00&text_color=D4D4D8&icon_color=F59E0B&ring_color=FF4F00" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Natdanai00TA&show_icons=true&count_private=true&hide_border=true&bg_color=111113&title_color=FF4F00&text_color=D4D4D8&icon_color=F59E0B&ring_color=FF4F00" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Natdanai00TA&hide_border=true&background=111113&ring=FF4F00&fire=F59E0B&currStreakNum=F5F5F4&sideNums=F5F5F4&currStreakLabel=FF4F00&sideLabels=A1A1AA&dates=71717A&stroke=27272A" alt="GitHub Streak" />
 </div>
 
